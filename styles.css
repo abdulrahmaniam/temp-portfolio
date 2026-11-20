@@ -1,8 +1,8 @@
 :root {
-  color-scheme: light;
+  color-scheme: dark;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-  color: #1f2328;
-  background: #ffffff;
+  color: #f0f6fc;
+  background: #0d1117;
 }
 
 * {
@@ -11,7 +11,7 @@
 
 body {
   margin: 0;
-  background: #ffffff;
+  background: #0d1117;
 }
 
 .readme {
@@ -34,13 +34,13 @@ h3 {
 h1 {
   padding-bottom: 0.3em;
   font-size: 2em;
-  border-bottom: 1px solid #d0d7de;
+  border-bottom: 1px solid #30363d;
 }
 
 h2 {
   padding-bottom: 0.3em;
   font-size: 1.5em;
-  border-bottom: 1px solid #d0d7de;
+  border-bottom: 1px solid #30363d;
 }
 
 h3 {
@@ -58,7 +58,7 @@ ul {
 }
 
 a {
-  color: #0969da;
+  color: #58a6ff;
   text-decoration: none;
 }
 
@@ -69,7 +69,7 @@ a:hover {
 code {
   padding: 0.2em 0.4em;
   border-radius: 6px;
-  background: #eff1f3;
+  background: #161b22;
   font-size: 85%;
 }
 
@@ -92,6 +92,66 @@ code {
 .stats img {
   width: min(100%, 495px);
   height: auto;
+}
+
+.contributions {
+  display: block;
+  min-height: 124px;
+  padding: 16px;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  background: #161b22;
+  overflow-x: auto;
+}
+
+.contribution-calendar {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(7, 11px);
+  grid-auto-columns: 11px;
+  gap: 3px;
+  width: max-content;
+  min-width: 760px;
+}
+
+.contribution-day {
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+  background: #21262d;
+}
+
+.contribution-day[data-level="1"] {
+  background: #0e4429;
+}
+
+.contribution-day[data-level="2"] {
+  background: #006d32;
+}
+
+.contribution-day[data-level="3"] {
+  background: #26a641;
+}
+
+.contribution-day[data-level="4"] {
+  background: #39d353;
+}
+
+.contribution-loading {
+  color: #8b949e;
+  font-size: 14px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 @media (max-width: 640px) {
