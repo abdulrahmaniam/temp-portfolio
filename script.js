@@ -4,7 +4,7 @@ const loading = document.querySelector(".contribution-loading");
 async function loadContributions() {
   try {
     const response = await fetch(
-      "https://github-contributions-api.jogruber.de/v4/peacelover3?y=last"
+      "https://github-contributions-api.jogruber.de/v4/abdulrahmaniam?y=last"
     );
     if (!response.ok) throw new Error("Could not load contributions");
 
