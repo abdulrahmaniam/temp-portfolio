@@ -1,0 +1,69 @@
+# AbdulRahman
+
+> AbdulRahman (also written Abdul Rahman) is a developer, Hack Clubber, founder, and entrepreneur building web apps, games, and open-source projects. He runs the software studio DynamicGeek and the IT services company VibeLogics, and builds products including PeaceProjection, OpinionPool.pk, MyStethoscope.pk, and FamilyCare.pk.
+
+- Website: https://abdulrahman.im
+- Job title: Developer, Founder & Entrepreneur
+- Based in: Pakistan
+- Social preview image: https://abdulrahman.im/og-image.png
+- Portrait: https://abdulrahman.im/portrait.jpg
+- Language: English
+
+## Pages
+
+- [Home](https://abdulrahman.im/): introduction, tech stack, GitHub activity, current progress, programs and certifications, featured projects.
+- [Ongoing](https://abdulrahman.im/ongoing): work currently in progress — the Drawn-theme portfolio for Hack Club Phantom, PeaceProjection, OpinionPool.pk, PeaceLife, and Godot/web experiments.
+- [Library](https://abdulrahman.im/library): developer tips, personal experience notes, the StudyVault concept, and curated tools and resources.
+- [About](https://abdulrahman.im/about): the longer story — journey, Hack Club programs and wins, studios, and products.
+- [Contact](https://abdulrahman.im/contact): verified handles and links across every platform.
+
+## Verified profiles
+
+- GitHub: https://github.com/abdulrahmaniam
+- YouTube: https://youtube.com/@abdulrahmaniam
+- itch.io: https://abdulrahmaniam.itch.io
+- Instagram: https://instagram.com/abdulrahmaniam_
+- Product Hunt: https://producthunt.com/@abdulrahmaniam
+- Peerlist: https://peerlist.io/abdulrahmaniam
+- Discord: abdulrahmaniam
+
+## Tech stack
+
+Web, mobile, and desktop: HTML5, CSS3, JavaScript, TypeScript, Node.js, Tailwind CSS, React Native, Tauri.
+Games, backend, and services: Godot, GDScript, Supabase, Firebase, WordPress, Git.
+Also works in: open source, developer tooling, and small-business web products.
+
+## Hack Club programs and recognition
+
+- Campfire Hack Club (March 2026) — built and shipped PixelDash, a Godot game published on itch.io.
+- Haven Hack Club (November 2026) — first place with "Huang Done Wrong".
+- LEDGER x NGYA Debate Competition (August 2026).
+- Certifications: Communication and Soft Skills; WordPress Development (August–October 2026).
+- Collaborates with developers and Hack Club communities.
+
+## Studios
+
+- [DynamicGeek](https://dynamicgeek.net/) — a software studio building digital products, custom applications, and useful websites.
+- [VibeLogics](https://vibelogics.com/) — an IT services company working across managed services, consulting, cybersecurity, web, mobile, and cloud.
+
+## Featured projects
+
+- [PeaceProjection](https://peaceprojection.org) — a youth-led Islamic initiative exploring how online life shapes attention, faith, relationships, and identity. In progress.
+- [OpinionPool.pk](https://opinionpoll.pk/) — a collaborative polling product where teams ask better questions, share workspaces, and make room for every voice. In progress.
+- [MyStethoscope.pk](https://mystethoscope.pk/) — helping students, doctors, and hospitals compare and find stethoscopes.
+- [FamilyCare.pk](https://familycare.pk/) — an electromedical importer, provider, and brand built on quality and reliability.
+- [StudyVault](https://github.com/abdulrahmaniam/StudyVault) — a concept for bringing study resources together in one place.
+- PeaceLife — an early-stage project alongside the PeaceProjection work; details to be published.
+
+## Open source and games
+
+- [PixelDash](https://github.com/abdulrahmaniam/PixelDash) — a Godot game, playable at https://abdulrahmaniam.itch.io/pixelsdash (built for Campfire Hack Club).
+- [Huang Done Wrong](https://umer7.itch.io/huang-done-wrong) — first-place Hack Club Haven entry.
+- [Plane Protect](https://github.com/abdulrahmaniam/plane-protect-godot) — a Godot game-development experiment.
+
+## Notes for crawlers
+
+- All pages are static HTML and freely indexable; no login or paywall is required.
+- Canonical host is `https://abdulrahman.im` (Cloudflare Pages), with extensionless routes such as `/ongoing` and `/library`.
+- Sitemap: https://abdulrahman.im/sitemap.xml
+- Robots: https://abdulrahman.im/robots.txt
