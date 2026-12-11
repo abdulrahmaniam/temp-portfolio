@@ -1,6 +1,14 @@
+
+@font-face {
+  font-family: 'Comic Shanns';
+  src: url('https://excalidraw.com') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
 :root {
   color-scheme: dark;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-family: 'Excalifont', cursive, sans-serif;
   color: #f0f6fc;
   background: #0d1117;
 }
